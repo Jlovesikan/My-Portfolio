@@ -336,6 +336,12 @@ font-size: 20px;
 font-size: 13px;
 }
 
+.navbar.fixed-top {
+  position: static !important; /* override fixed */
+  top: auto !important;
+  width: auto !important;
+}
+
 }
 
 
