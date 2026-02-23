@@ -178,7 +178,7 @@ section {
   align-items: center;
 }
 
-.home-hero .home-icon a {
+.homehero .home-icon a {
   display: inline-flex;
   justify-content: center;
   align-items: center;
@@ -193,7 +193,7 @@ section {
   transition: 0.5s;
 }
 
-.home-hero a:hover {
+.homehero a:hover {
   background-color: #e71c3d;
   color: #fff;
   box-shadow: 0 0 20px #e71c3d;
@@ -236,16 +236,16 @@ section {
   transition: 0.5s;
 }
 
-.card.custom-card {
+.custom-card {
   background-color: transparent;
-  color: #fff;
+  color: #fff !important;
   box-shadow: 0 0 5px #35383a;
   border: none;
   border-radius: 0;
   transition: 0.5s;
 }
 
-.card.custom-card:hover {
+.custom-card:hover {
   box-shadow: 0 0 20px #e71c3d;
   transition: 0.5s;
 }
@@ -440,9 +440,125 @@ animation: react 2s linear forwards;
 }
 
 
+.project-card{
+  padding: 0px 0 0px 0;
+  border-radius: 10px !important;
+  background: transparent !important;
+  color: #fff !important;
+  transition: 0.5s;
+  height:32rem !important;
+}
+
+.card-body{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-img-top{
+  border-radius: 0% !important;
+}
+
+.project-card .btn{
+  background-color: #e71c3d !important;
+  border: 2px solid #e71c3d;
+  border-radius: 50px;
+  color: #fff !important;
+  margin: 10px 0 30px 0px;
+  transition: 0.5s;
+}
+
+.card-title{
+  color: #e71c3d !important;
+}
+
+.project-card .btn:hover {
+  box-shadow: 0 0 20px #e71c3d;
+  transition: 0.5s;
+}
+
+.fa,.bi {
+  color: #e71c3d;
+  
+}
+
+.contact-info{
+  color: #e71c3d;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.5;
+}
+
+.contact-info:hover{
+  color: #fff;
+  transition: 0.5;
+}
+
+.contact-phone{
+  color: #e71c3d;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.contact-phone:hover{
+  color: #fff;
+  transition: 0.5;
+}
+
+.contact .contact-icon a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  text-decoration: none;
+  background-color: transparent;
+  border: 2px solid #e71c3d;
+  border-radius: 50%;
+  color: #e71c3d;
+  margin: 0px 15px 0px 0;
+  transition: 0.5s;
+}
+
+.contact .contact-icon a:hover {
+  background-color: #e71c3d;
+  color: #fff;
+  box-shadow: 0 0 20px #e71c3d;
+  transition: 0.5s;
+}
 
 
 
+.form-btn {
+  background-color: #e71c3d !important;
+  border: 2px solid #e71c3d;
+  border-radius: 0px !important;
+  color: #fff !important;
+  transition: 0.5s;
+  width: 100%;
+}
+
+.form-btn:hover {
+  box-shadow: 0 0 20px #e71c3d;
+  transition: 0.5s;
+}
+
+.form-control {
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+.form-control:focus {
+  box-shadow: none !important;
+  outline: none !important;
+  border: none !important;
+}
+
+footer{
+  background-color: #e71c3d !important;
+  margin-top: 40px;
+
+}
 
 
 
@@ -519,6 +635,18 @@ animation: react 2s linear forwards;
     position: static !important; /* override fixed */
     top: auto !important;
     width: auto !important;
+  }
+  .contact {
+    text-align: center !important;
+  }
+
+  .con-h4 ,.con-p{
+    text-align: center;
+  }
+  .con-icon{
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
   }
 }
 
